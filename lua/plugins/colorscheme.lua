@@ -1,10 +1,12 @@
 return {
   -- add gruvbox
-  { "ellisonleao/gruvbox.nvim" },
-  priority = 1000,
-  opts = {
-    contrast = "hard",
-    background = "dark",
+  {
+    "ellisonleao/gruvbox.nvim",
+    priority = 1000,
+    opts = {
+      contrast = "hard",
+      transparent_mode = false,
+    },
   },
   --{
   -- "dgrco/hearthlight.nvim",
